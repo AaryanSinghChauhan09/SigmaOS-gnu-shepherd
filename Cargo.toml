@@ -1,0 +1,10 @@
+[package]
+name = "SigmaOS-gnu-shepherd"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "SigmaOS gnu-shepherd component"
+
+[lib]
+name = "gnu_shepherd"
+path = "src/lib.rs"
