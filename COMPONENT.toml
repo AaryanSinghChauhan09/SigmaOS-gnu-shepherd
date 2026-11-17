@@ -3,7 +3,7 @@ name = "SigmaOS-gnu-shepherd"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "gnu-shepherd component"
+description = "GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies"
 upstream = []
 
 [contract]
