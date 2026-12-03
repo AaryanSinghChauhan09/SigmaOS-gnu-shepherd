@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-gnu-shepherd: gnu shepherd component model.
 //!
 //! Real implementation: shepherds, events, validation, deterministic storage.
