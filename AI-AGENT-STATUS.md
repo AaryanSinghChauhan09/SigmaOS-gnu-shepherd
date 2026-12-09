@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-gnu-shepherd
 - **Description:** GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies
-- **Implementation:** Rust crate — 2 source file(s), ~88 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~431 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** gnu-shepherd: status parser + service dependency graph (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
