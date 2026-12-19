@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gnu-shepherd-maintenance
-description: Maintain SigmaOS-gnu-shepherd (system): GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies
+description: "Maintain SigmaOS-gnu-shepherd (system): GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies"
 ---
 
 # SigmaOS-gnu-shepherd Maintenance & Parity Skill
