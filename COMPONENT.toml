@@ -7,7 +7,7 @@ description = "GNU Shepherd init system compatibility layer with Guile-based con
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-gnu-shepherd"]
 depends_on = []
 
 [maturity]
