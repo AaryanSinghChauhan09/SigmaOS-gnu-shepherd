@@ -4,7 +4,7 @@ GNU Shepherd init system compatibility layer with Guile-based configuration and 
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-gnu-shepherd`
 - **Maturity:** Implemented
 - **Language:** rust
 
